@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navigation Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-content">
+    <div class="loader-ring"></div>
+    <div class="loader-ring"></div>
+    <div class="loader-ring"></div>
+    <p class="loader-text">Navigation Website</p>
+  </div>
+</div>
+
+<button id="scrollToTop" class="scroll-top-btn" aria-label="Scroll to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<div id="progressBar" class="progress-bar"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="particles" id="particles"></div>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <span class="logo-text">Navigation</span>
+      <span class="logo-highlight">Website</span>
+    </a>
+    <div class="nav-menu" id="navMenu">
+      <ul class="nav-list">
+        <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+        <li class="nav-item"><a href="#features" class="nav-link">Features</a></li>
+        <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+    <div class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-bg-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-subtitle">Welcome to the Future of Navigation</p>
+    <h1 class="hero-title">
+      <span class="gradient-text">Building Modern Interactive</span>
+      <span class="typing-wrapper">
+        <span class="typing-text" id="typingText"></span>
+        <span class="typing-cursor">|</span>
+      </span>
+    </h1>
+    <p class="hero-description">A Creative Frontend Developer & UI Designer crafting immersive digital experiences with cutting-edge technology and innovative design.</p>
+    <div class="hero-buttons">
+      <a href="#services" class="btn btn-primary"><i class="fas fa-rocket"></i> Explore Website</a>
+      <a href="#contact" class="btn btn-secondary"><i class="fas fa-envelope"></i> Contact Me</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="stat-number" data-target="50">0</span>
+        <span class="stat-plus">+</span>
+        <span class="stat-label">Projects</span>
+      </div>
+      <div class="hero-stat">
+        <span class="stat-number" data-target="30">0</span>
+        <span class="stat-plus">+</span>
+        <span class="stat-label">Clients</span>
+      </div>
+      <div class="hero-stat">
+        <span class="stat-number" data-target="5">0</span>
+        <span class="stat-plus">+</span>
+        <span class="stat-label">Years Exp</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-cards" id="heroCards">
+    <div class="float-card card-1"><i class="fas fa-code"></i><span>HTML5</span></div>
+    <div class="float-card card-2"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+    <div class="float-card card-3"><i class="fab fa-js"></i><span>JavaScript</span></div>
+    <div class="float-card card-4"><i class="fas fa-cube"></i><span>3D Effects</span></div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Scroll Down</span>
+    <div class="mouse"><div class="wheel"></div></div>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="section-header">
+    <span class="section-badge">About Me</span>
+    <h2 class="section-title">Crafting Digital <span class="gradient-text">Excellence</span></h2>
+    <p class="section-subtitle">Passionate about creating seamless, interactive web experiences that captivate and engage.</p>
+  </div>
+  <div class="about-content">
+    <div class="about-image">
+      <div class="about-image-wrapper">
+        <h3 class="profile-name">Padmavati B</h3>
+        <div class="profile-container">
+          <img src="images/profile.jpeg" alt="Padmavati B" class="profile-image">
+        </div>
+        <div class="about-floating-icons">
+          <i class="fas fa-pen-fancy"></i>
+          <i class="fas fa-laptop-code"></i>
+          <i class="fas fa-paint-brush"></i>
+          <i class="fas fa-rocket"></i>
+        </div>
+      </div>
+    </div>
+    <div class="about-text">
+      <h3>Frontend Developer & UI/UX Designer</h3>
+      <p>I specialize in building modern, responsive, and interactive web applications with a focus on user experience and performance. With years of experience in the industry, I bring ideas to life through clean code and creative design.</p>
+      <p>My expertise spans across modern JavaScript frameworks, CSS animations, 3D web experiences, and responsive design patterns that work flawlessly across all devices.</p>
+      <div class="skills">
+        <div class="skill">
+          <div class="skill-info"><span>HTML & CSS</span><span>95%</span></div>
+          <div class="skill-bar"><div class="skill-progress" data-width="95%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-info"><span>JavaScript</span><span>90%</span></div>
+          <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-info"><span>React & Frameworks</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-info"><span>UI/UX Design</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section services" id="services">
+  <div class="section-header">
+    <span class="section-badge">What I Do</span>
+    <h2 class="section-title">Premium <span class="gradient-text">Services</span></h2>
+    <p class="section-subtitle">Delivering high-quality digital solutions tailored to your needs.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card" data-tilt>
+      <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+      <h3>Web Design</h3>
+      <p>Beautiful, responsive designs that capture your brand's essence and engage your audience.</p>
+    </div>
+    <div class="service-card" data-tilt>
+      <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+      <h3>UI/UX Design</h3>
+      <p>Intuitive user interfaces and seamless experiences that delight users at every step.</p>
+    </div>
+    <div class="service-card" data-tilt>
+      <div class="service-icon"><i class="fas fa-code"></i></div>
+      <h3>Responsive Development</h3>
+      <p>Cross-platform compatible websites that look perfect on every device and screen size.</p>
+    </div>
+    <div class="service-card" data-tilt>
+      <div class="service-icon"><i class="fas fa-sitemap"></i></div>
+      <h3>Navigation Systems</h3>
+      <p>Complex navigation architectures built with performance and user experience in mind.</p>
+    </div>
+    <div class="service-card" data-tilt>
+      <div class="service-icon"><i class="fas fa-cubes"></i></div>
+      <h3>Frontend Engineering</h3>
+      <p>Robust, scalable frontend solutions using modern frameworks and best practices.</p>
+    </div>
+    <div class="service-card" data-tilt>
+      <div class="service-icon"><i class="fas fa-magic"></i></div>
+      <h3>Interactive Animations</h3>
+      <p>Engaging animations and micro-interactions that bring your digital products to life.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section features" id="features">
+  <div class="section-header">
+    <span class="section-badge">Why Choose Us</span>
+    <h2 class="section-title">Powerful <span class="gradient-text">Features</span></h2>
+    <p class="section-subtitle">Everything you need to build amazing digital experiences.</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-box">
+      <div class="feature-icon"><i class="fas fa-mobile-screen"></i></div>
+      <h3>Responsive Design</h3>
+      <p>Fully responsive layouts that adapt beautifully to any screen size.</p>
+      <div class="feature-counter" data-count="100">0</div>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+      <h3>Fast Performance</h3>
+      <p>Optimized code and assets for lightning-fast load times.</p>
+      <div class="feature-counter" data-count="99">0</div>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+      <h3>Modern UI</h3>
+      <p>Cutting-edge design patterns and modern aesthetic appeal.</p>
+      <div class="feature-counter" data-count="95">0</div>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon"><i class="fas fa-cube"></i></div>
+      <h3>3D Animations</h3>
+      <p>Immersive 3D effects powered by CSS transforms and perspective.</p>
+      <div class="feature-counter" data-count="90">0</div>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon"><i class="fas fa-compass"></i></div>
+      <h3>Smooth Navigation</h3>
+      <p>Intuitive navigation with smooth scrolling and transitions.</p>
+      <div class="feature-counter" data-count="98">0</div>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon"><i class="fas fa-hand-peace"></i></div>
+      <h3>Interactive Experience</h3>
+      <p>Engaging interactions that keep users coming back for more.</p>
+      <div class="feature-counter" data-count="96">0</div>
+    </div>
+  </div>
+</section>
+
+<section class="section gallery" id="gallery">
+  <div class="section-header">
+    <span class="section-badge">Portfolio</span>
+    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+    <p class="section-subtitle">Explore some of my recent work and creative endeavors.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <div class="gallery-img"><i class="fas fa-laptop-house"></i></div>
+      <div class="gallery-overlay">
+        <h3>E-Commerce Platform</h3>
+        <p>Modern shopping experience</p>
+        <a href="#" class="gallery-link"><i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-img"><i class="fas fa-chart-line"></i></div>
+      <div class="gallery-overlay">
+        <h3>Analytics Dashboard</h3>
+        <p>Data visualization</p>
+        <a href="#" class="gallery-link"><i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-img"><i class="fas fa-gamepad"></i></div>
+      <div class="gallery-overlay">
+        <h3>Gaming Portal</h3>
+        <p>Interactive gaming experience</p>
+        <a href="#" class="gallery-link"><i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-img"><i class="fas fa-cloud-sun"></i></div>
+      <div class="gallery-overlay">
+        <h3>Weather App</h3>
+        <p>Real-time weather data</p>
+        <a href="#" class="gallery-link"><i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-img"><i class="fas fa-hospital"></i></div>
+      <div class="gallery-overlay">
+        <h3>Healthcare Platform</h3>
+        <p>Patient management system</p>
+        <a href="#" class="gallery-link"><i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-img"><i class="fas fa-graduation-cap"></i></div>
+      <div class="gallery-overlay">
+        <h3>Learning Management</h3>
+        <p>Online education platform</p>
+        <a href="#" class="gallery-link"><i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section testimonials" id="testimonials">
+  <div class="section-header">
+    <span class="section-badge">Testimonials</span>
+    <h2 class="section-title">What <span class="gradient-text">Clients Say</span></h2>
+    <p class="section-subtitle">Hear from the people I've had the pleasure of working with.</p>
+  </div>
+  <div class="testimonials-carousel">
+    <div class="testimonial-track" id="testimonialTrack">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="testimonial-text">"Absolutely incredible work! The 3D navigation system they built exceeded our expectations. Highly recommended."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+          <div><h4>Sarah Johnson</h4><span>CEO, TechStart</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="testimonial-text">"A true frontend wizard! The attention to detail and smooth animations made our website stand out."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+          <div><h4>Michael Chen</h4><span>Product Manager, WebFlow</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="testimonial-text">"Working with them was a pleasure. The responsive design perfectly captured our brand vision."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+          <div><h4>Emily Rodriguez</h4><span>Creative Director, DesignLab</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="testimonial-text">"Professional, creative, and technically superb. The 3D effects on our site are truly next-level."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+          <div><h4>David Kim</h4><span>Founder, InnovateTech</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-controls">
+      <button class="carousel-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+      <div class="carousel-dots" id="carouselDots"></div>
+      <button class="carousel-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="section-header">
+    <span class="section-badge">Get In Touch</span>
+    <h2 class="section-title">Let's Build <span class="gradient-text">Together</span></h2>
+    <p class="section-subtitle">Have a project in mind? Let's create something amazing together.</p>
+  </div>
+  <div class="contact-content">
+    <div class="contact-info">
+      <div class="contact-card">
+        <i class="fas fa-envelope"></i>
+        <h3>Email</h3>
+        <p>padmavatibellikoppa@gmail.com</p>
+      </div>
+      <div class="contact-card">
+        <i class="fas fa-phone"></i>
+        <h3>Phone</h3>
+        <p>+91 8549054525</p>
+      </div>
+      <div class="contact-card">
+        <i class="fas fa-location-dot"></i>
+        <h3>Location</h3>
+        <p>Bangalore, India</p>
+      </div>
+      <div class="social-sidebar">
+        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-dribbble"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-behance"></i></a>
+      </div>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <div class="form-group">
+        <input type="text" id="name" required>
+        <label for="name">Your Name</label>
+      </div>
+      <div class="form-group">
+        <input type="email" id="email" required>
+        <label for="email">Your Email</label>
+      </div>
+      <div class="form-group">
+        <input type="text" id="subject">
+        <label for="subject">Subject</label>
+      </div>
+      <div class="form-group">
+        <textarea id="message" rows="5" required></textarea>
+        <label for="message">Your Message</label>
+      </div>
+      <button type="submit" class="btn btn-primary submit-btn">
+        <i class="fas fa-paper-plane"></i> Send Message
+        <span class="btn-glow"></span>
+      </button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span class="logo-text">Navigation</span>
+        <span class="logo-highlight">Website</span>
+      </div>
+      <p>Creating immersive digital experiences with cutting-edge technology and innovative design solutions.</p>
+      <div class="footer-social">
+        <a href="#" class="footer-social-icon"><i class="fab fa-github"></i></a>
+        <a href="#" class="footer-social-icon"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="footer-social-icon"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="footer-social-icon"><i class="fab fa-dribbble"></i></a>
+        <a href="#" class="footer-social-icon"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#features">Features</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-links">
+      <h3>Services</h3>
+      <a href="#">Web Design</a>
+      <a href="#">UI/UX Design</a>
+      <a href="#">Frontend Dev</a>
+      <a href="#">Animations</a>
+      <a href="#">Consulting</a>
+    </div>
+    <div class="footer-newsletter">
+      <h3>Stay Updated</h3>
+      <p>Subscribe to get the latest updates</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Enter your email">
+        <button><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Navigation Website. All rights reserved. Designed with <i class="fas fa-heart"></i> for the web.</p>
+  </div>
+</footer>
+
+<div class="faq-section">
+  <div class="section-header">
+    <span class="section-badge">FAQ</span>
+    <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+  </div>
+  <div class="faq-container">
+    <div class="faq-item">
+      <div class="faq-question">
+        <h3>What technologies do you use?</h3>
+        <i class="fas fa-chevron-down"></i>
+      </div>
+      <div class="faq-answer"><p>I specialize in HTML5, CSS3, JavaScript, React, and modern frontend frameworks with a focus on animations and responsive design.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">
+        <h3>How long does a typical project take?</h3>
+        <i class="fas fa-chevron-down"></i>
+      </div>
+      <div class="faq-answer"><p>Project timelines vary based on complexity. A typical website takes 2-4 weeks, while more complex applications may take 6-8 weeks.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">
+        <h3>Do you offer responsive design?</h3>
+        <i class="fas fa-chevron-down"></i>
+      </div>
+      <div class="faq-answer"><p>Absolutely! Every project I build is fully responsive and optimized for all devices from mobile phones to large desktop screens.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">
+        <h3>What is your pricing model?</h3>
+        <i class="fas fa-chevron-down"></i>
+      </div>
+      <div class="faq-answer"><p>I offer both fixed-price packages and hourly rates depending on the project scope. Contact me for a free consultation and quote.</p></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
